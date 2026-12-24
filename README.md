@@ -31,10 +31,10 @@ Reference an asset with its repository-relative path. For example:
 For use in another repository or hosted project, link directly to the raw file URL:
 
 ```text
-https://raw.githubusercontent.com/denuwanbogoda33/Kinetic-f1-test/main/images/tire/soft.svg
+https://raw.githubusercontent.com/denuwanbogoda33/Kinetic-f1-test/main/images/tires/soft.svg
 ```
 
-Replace `images/tire/soft.svg` with the path of the asset you need.
+Replace `images/tires/soft.svg` with the path of the asset you need.
 
 ## Repository Structure
 
